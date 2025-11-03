@@ -13,6 +13,14 @@
             padding: 0;
             box-sizing: border-box;
         }
+
+        @font-face {
+  font-family: 'font';
+  src: url('C:\Users\ANUGRAH-HR\Desktop\fire\Libertinus-Serif-Bold\libertinus-serif') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
         
         body {
             font-family: 'Open Sans', sans-serif;
@@ -73,7 +81,7 @@
         }
         
         .logo-text {
-            font-family: 'Poppins', sans-serif;
+            font-family: font ;
             font-size: 28px;
             font-weight: 800;
             color: var(--primary);
@@ -97,7 +105,12 @@
         }
         
         .logo-text span {
+             font-family: font ;
             color: var(--secondary);
+        }
+        #safety{
+             font-family: font ;
+            color:var(--primary);
         }
         
         nav ul {
@@ -157,7 +170,7 @@
             min-height: 600px;
             position: relative;
             overflow: hidden;
-          background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('images/fireman3.jpg');
+          background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('images/hero.jpeg');
             background-size: cover;
             background-position: center;
             background-attachment: fixed;
@@ -1083,16 +1096,19 @@
                 margin: 10px 0;
             }
             
-            .logo-container {
-                flex-direction: row;
-                gap: 10px;
-                align-items: center;
-                width: auto;
-            }
-            
-            .logo-img {
-                height: 40px;
-            }
+          @media (max-width: 768px) {
+    .logo-container {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-left: 12px; /* 👈 thoda right side push */
+    }
+
+    .logo-img {
+        height: 40px;
+    }
+}
+
             
              .logo-text {
         position: absolute;
